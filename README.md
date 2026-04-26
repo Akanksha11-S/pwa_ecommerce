@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ShopName — Next.js Ecommerce App
 
 A production-ready ecommerce app with full metadata, SEO, Open Graph, JSON-LD structured data, and a working cart.
@@ -50,3 +51,6 @@ npm run start
 - TypeScript
 - Tailwind CSS
 - React Context (cart state)
+=======
+# pwa_ecommerce
+>>>>>>> 8a1e8a7ba3d8a7b4d066385fc8abf6fcbbcc42ed
