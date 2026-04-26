@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --accent: #F97316;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  @apply bg-white text-gray-900 antialiased;
+}
+
+.btn-primary {
+  @apply bg-orange-500 hover:bg-orange-600 text-white font-semibold px-6 py-3 rounded-lg transition-colors duration-200;
+}
+
+.btn-secondary {
+  @apply border border-gray-300 hover:border-gray-400 text-gray-700 font-medium px-6 py-3 rounded-lg transition-colors duration-200;
+}
+
+.card {
+  @apply bg-white border border-gray-200 rounded-xl overflow-hidden hover:shadow-md transition-shadow duration-200;
+}
